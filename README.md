@@ -1,5 +1,5 @@
 
-# 🤖 AI-Powered Portfolio Generator
+# 🤖 CodeFolio: AI-Powered Portfolio Generator
 
 ⚡️ Instantly generate and deploy a stunning developer portfolio by simply entering a GitHub username. This project leverages the GitHub API for project data and Google's Gemini AI for dynamic content generation.
 
